@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reviews &amp; Contact | Bean Boutique</title>
+    <link rel="stylesheet" href="https://unpkg.com/swiper@7/swiper-bundle.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div id="menu-btn" class="fas fa-bars" aria-label="Toggle menu"></div>
+        <a href="index.html" class="logo">SunnySide Reload Barista <i class="fas fa-mug-hot"></i></a>
+        <nav class="navbar" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">home</a></li>
+                <li><a href="selection.html">coffee &amp; food</a></li>
+                <li><a href="blends.html">unique blends</a></li>
+                <li><a href="equipment.html">equipment</a></li>
+                <li><a href="reviews.html" class="active">reviews &amp; contact</a></li>
+            </ul>
+        </nav>
+        <a href="basket.html" class="btn cart-link">
+            <i class="fas fa-shopping-basket"></i> basket (<span id="cart-count">0</span>)
+        </a>
+    </header>
+
+    <main class="page-top">
+        <!-- CUSTOMER REVIEWS -->
+        <section class="review" id="review">
+            <h1 class="heading">reviews <span>what people say</span></h1>
+
+            <div class="swiper review-slider">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide box">
+                        <i class="fas fa-quote-left"></i>
+                        <i class="fas fa-quote-right"></i>
+                        <img src="image/bos1.png" alt="Fiddel Kamala">
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p>Best flat white in town. The Shire Highland roast is consistently smooth and fresh.</p>
+                        <h3>Fiddel Kamala</h3>
+                        <span>regular guest</span>
+                    </div>
+                    <div class="swiper-slide box">
+                        <i class="fas fa-quote-left"></i>
+                        <i class="fas fa-quote-right"></i>
+                        <img src="image/bos2.png" alt="Brian Undi">
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p>Fast delivery on beans and the pour-over dripper transformed my morning routine.</p>
+                        <h3>Brian Undi</h3>
+                        <span>home brewer</span>
+                    </div>
+                    <div class="swiper-slide box">
+                        <i class="fas fa-quote-left"></i>
+                        <i class="fas fa-quote-right"></i>
+                        <img src="image/bos3.png" alt="Tanyan Shungking">
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p>Relaxed atmosphere, friendly baristas, and genuinely great single-origin espresso.</p>
+                        <h3>Tanyan Shungking</h3>
+                        <span>satisfied client</span>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </section>
+
+        <!-- WORKING Q&A ACCORDION WITH ANIMATED SEARCH -->
+        <section class="faq" id="faq">
+            <h2 class="heading">q &amp; a <span>common questions</span></h2>
+
+            <div class="search-bar">
+                <input type="text" id="faq-search" placeholder="Search questions...">
+                <button type="button" class="search-btn" aria-label="Search Q&amp;A">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+
+            <div class="faq-container">
+                <div class="faq-item">
+                    <button type="button" class="faq-question">Do you offer dairy-free milk options? <i class="fas fa-chevron-down"></i></button>
+                    <div class="faq-answer"><p>Yes, we offer oat, almond, and soy milk across all espresso-based drinks.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button type="button" class="faq-question">Can I buy whole beans or ground coffee? <i class="fas fa-chevron-down"></i></button>
+                    <div class="faq-answer"><p>Every blend can be bought as whole beans or ground fresh for espresso, pour-over, or French press.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button type="button" class="faq-question">How long does local delivery take? <i class="fas fa-chevron-down"></i></button>
+                    <div class="faq-answer"><p>Orders placed before 2 PM are dispatched the same day and arrive within 24–48 hours.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RESPONSIVE CONTACT SECTION (FIRST NAME, LAST NAME, EMAIL SUBMIT) -->
+        <section class="book" id="contact">
+            <h2 class="heading">contact <span>reserve a table</span></h2>
+
+            <form action="mailto:hello@beanboutique.com" method="post" enctype="text/plain">
+                <div class="input-group">
+                    <input type="text" name="first_name" placeholder="First name" class="box" required>
+                    <input type="text" name="last_name" placeholder="Last name" class="box" required>
+                </div>
+                <input type="email" name="email" placeholder="Email address" class="box" required>
+                <textarea name="message" placeholder="Message or booking date/time" class="box" cols="30" rows="6" required></textarea>
+                <input type="submit" value="send email" class="btn">
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="credit">created by <span>bean boutique web team</span> | all rights reserved</div>
+    </footer>
+
+    <script src="https://unpkg.com/swiper@7/swiper-bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

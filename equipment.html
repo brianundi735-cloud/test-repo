@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brewing Equipment | Bean Boutique</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div id="menu-btn" class="fas fa-bars" aria-label="Toggle menu"></div>
+        <a href="index.html" class="logo">SunnySide Reload Barista <i class="fas fa-mug-hot"></i></a>
+        <nav class="navbar" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">home</a></li>
+                <li><a href="selection.html">coffee &amp; food</a></li>
+                <li><a href="blends.html">unique blends</a></li>
+                <li><a href="equipment.html" class="active">equipment</a></li>
+                <li><a href="reviews.html">reviews &amp; contact</a></li>
+            </ul>
+        </nav>
+        <a href="basket.html" class="btn cart-link">
+            <i class="fas fa-shopping-basket"></i> basket (<span id="cart-count">0</span>)
+        </a>
+    </header>
+
+    <main class="page-top">
+        <section class="menu" id="equipment">
+            <h1 class="heading">brewing gear <span>brew at home</span></h1>
+
+            <div class="search-bar">
+                <input type="text" id="product-search" placeholder="Search equipment (e.g. Kettle, Press)...">
+                <button type="button" class="search-btn" aria-label="Search equipment">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+
+            <!-- PLUGIN 3: GLIGHTBOX IMAGE PREVIEW -->
+            <div class="box-container product-grid">
+                <div class="box product-card" data-name="ceramic pour-over dripper">
+                    <a href="image/menu-5.png" class="glightbox" data-title="Ceramic Pour-Over Dripper">
+                        <img src="image/Oceanside Pour Over Ceramic Cone Coffee Brewing Set.jpeg" alt="Ceramic Pour-Over Dripper">
+                    </a>
+                    <div class="content">
+                        <h3>ceramic pour-over dripper</h3>
+                        <p>Spiral ribbed cone for even extraction and clean cups.</p>
+                        <span>$24.99</span>
+                        <button type="button" class="btn add-to-cart" data-id="eq-1" data-name="Ceramic Pour-Over Dripper" data-price="24.99">add to basket</button>
+                    </div>
+                </div>
+
+                <div class="box product-card" data-name="gooseneck kettle">
+                    <a href="image/menu-6.png" class="glightbox" data-title="Gooseneck Pouring Kettle">
+                        <img src="image/Hario Buono Gooseneck Kettle_ Pour-Over Coffee Like a Barista.jpeg" alt="Gooseneck Pouring Kettle">
+                    </a>
+                    <div class="content">
+                        <h3>gooseneck kettle</h3>
+                        <p>Stainless steel precision spout for steady flow control.</p>
+                        <span>$39.99</span>
+                        <button type="button" class="btn add-to-cart" data-id="eq-2" data-name="Gooseneck Kettle" data-price="39.99">add to basket</button>
+                    </div>
+                </div>
+
+                <div class="box product-card" data-name="glass french press">
+                    <a href="image/home-img-2.png" class="glightbox" data-title="Glass French Press">
+                        <img src="image/Classic French Press Coffee Maker for Rich Morning Coffee.jpeg" alt="Glass French Press">
+                    </a>
+                    <div class="content">
+                        <h3>glass french press</h3>
+                        <p>8-cup borosilicate press with double-mesh filter.</p>
+                        <span>$29.50</span>
+                        <button type="button" class="btn add-to-cart" data-id="eq-3" data-name="Glass French Press" data-price="29.50">add to basket</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="credit">created by <span>bean boutique web team</span> | all rights reserved</div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/gh/mcstudios/glightbox/dist/js/glightbox.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

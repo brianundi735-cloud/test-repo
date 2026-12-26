@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unique Blends | Bean Boutique</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div id="menu-btn" class="fas fa-bars" aria-label="Toggle menu"></div>
+        <a href="index.html" class="logo">SunnySide Reload Barista <i class="fas fa-mug-hot"></i></a>
+        <nav class="navbar" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">home</a></li>
+                <li><a href="selection.html">coffee &amp; food</a></li>
+                <li><a href="blends.html" class="active">unique blends</a></li>
+                <li><a href="equipment.html">equipment</a></li>
+                <li><a href="reviews.html">reviews &amp; contact</a></li>
+            </ul>
+        </nav>
+        <a href="basket.html" class="btn cart-link">
+            <i class="fas fa-shopping-basket"></i> basket (<span id="cart-count">0</span>)
+        </a>
+    </header>
+
+    <main class="page-top">
+        <section class="menu" id="blends">
+            <h1 class="heading">unique blends <span>roasted in-house</span></h1>
+
+            <div class="search-bar">
+                <input type="text" id="product-search" placeholder="Search blends (e.g. Highland, Sunrise)...">
+                <button type="button" class="search-btn" aria-label="Search blends">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+
+            <!-- PLUGIN 2: AOS SCROLL ANIMATIONS -->
+            <div class="box-container product-grid">
+                <div class="box product-card" data-name="shire highland roast" data-aos="fade-up">
+                    <img src="image/Coffee Bag Packaging Design _ Premium Whole Bean Coffee Branding.jpeg" alt="Shire Highland Roast">
+                    <div class="content">
+                        <h3>shire highland roast</h3>
+                        <p>Bright citrus acidity with toasted almond finish. (250g bag)</p>
+                        <span>$12.99</span>
+                        <button type="button" class="btn add-to-cart" data-id="bld-1" data-name="Shire Highland Roast" data-price="12.99">add to basket</button>
+                    </div>
+                </div>
+
+                <div class="box product-card" data-name="midnight velvet espresso" data-aos="fade-up" data-aos-delay="100">
+                    <img src="image/Trending Label Design — Midnight Roast — coffee label.jpeg" alt="Midnight Velvet Espresso">
+                    <div class="content">
+                        <h3>midnight velvet espresso</h3>
+                        <p>Dark chocolate, molasses, and heavy velvety crema. (250g bag)</p>
+                        <span>$13.50</span>
+                        <button type="button" class="btn add-to-cart" data-id="bld-2" data-name="Midnight Velvet Espresso" data-price="13.50">add to basket</button>
+                    </div>
+                </div>
+
+                <div class="box product-card" data-name="sunrise reserve" data-aos="fade-up" data-aos-delay="200">
+                    <img src="image/Elevate Your Morning Routine with Mark Dickson's Signature Blend BLENDS_.jpeg" alt="Sunrise Reserve">
+                    <div class="content">
+                        <h3>sunrise reserve</h3>
+                        <p>Balanced medium roast with honey and red berry notes. (250g bag)</p>
+                        <span>$11.99</span>
+                        <button type="button" class="btn add-to-cart" data-id="bld-3" data-name="Sunrise Reserve" data-price="11.99">add to basket</button>
+                    </div>
+                </div>
+
+                <div class="box product-card" data-name="decaf mountain blend" data-aos="fade-up" data-aos-delay="300">
+                    <img src="image/Velvet Coffee Co_.jpeg" alt="Decaf Mountain Blend">
+                    <div class="content">
+                        <h3>decaf mountain blend</h3>
+                        <p>Swiss water decaf keeping full caramel sweetness. (250g bag)</p>
+                        <span>$12.50</span>
+                        <button type="button" class="btn add-to-cart" data-id="bld-4" data-name="Decaf Mountain Blend" data-price="12.50">add to basket</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="credit">created by <span>bean boutique web team</span> | all rights reserved</div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

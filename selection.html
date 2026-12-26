@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee &amp; Food Selection | Bean Boutique</title>
+    <link rel="stylesheet" href="https://unpkg.com/swiper@7/swiper-bundle.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div id="menu-btn" class="fas fa-bars" aria-label="Toggle menu"></div>
+        <a href="index.html" class="logo">SunnySide Reload Barista <i class="fas fa-mug-hot"></i></a>
+        <nav class="navbar" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">home</a></li>
+                <li><a href="selection.html" class="active">coffee &amp; food</a></li>
+                <li><a href="blends.html">unique blends</a></li>
+                <li><a href="equipment.html">equipment</a></li>
+                <li><a href="reviews.html">reviews &amp; contact</a></li>
+            </ul>
+        </nav>
+        <a href="basket.html" class="btn cart-link">
+            <i class="fas fa-shopping-basket"></i> basket (<span id="cart-count">0</span>)
+        </a>
+    </header>
+
+    <main class="page-top">
+        <!-- COFFEE SELECTION -->
+        <section class="menu" id="selection">
+            <h1 class="heading">coffee selection <span>popular menu</span></h1>
+
+            <div class="search-bar">
+                <input type="text" id="product-search" placeholder="Search coffees or food (e.g. Espresso, Croissant)...">
+                <button type="button" class="search-btn" aria-label="Search products">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+
+            <!-- PLUGIN 1: SWIPER CAROUSEL -->
+            <div class="swiper product-slider">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide box">
+                        <img src="image/classicexp.jpeg" alt="Classic Espresso">
+                        <div class="content">
+                            <h3>classic espresso</h3>
+                            <p>Rich, bold double shot with dark cocoa notes.</p>
+                            <span>$4.50</span>
+                        </div>
+                    </div>
+                    <div class="swiper-slide box">
+                        <img src="image/flatwhte.jpeg" alt="Flat White">
+                        <div class="content">
+                            <h3>flat white</h3>
+                            <p>Velvety microfoam poured over double ristretto.</p>
+                            <span>$5.25</span>
+                        </div>
+                    </div>
+                    <div class="swiper-slide box">
+                        <img src="image/Iced Vanilla Bean Cold Brew Coffee Swirl.jpeg" alt="Cold Brew">
+                        <div class="content">
+                            <h3>cold brew</h3>
+                            <p>Steeped for 18 hours for crisp, low-acid refreshment.</p>
+                            <span>$5.50</span>
+                        </div>
+                    </div>
+                    <div class="swiper-slide box">
+                        <img src="image/crosss.jpeg" alt="Butter Croissant">
+                        <div class="content">
+                            <h3>Butter Croissant</h3>
+                            <p>Flaky, golden french-style pastry baked fresh every morning.</p>
+                            <span>$3.75</span>
+                        </div>
+                    </div>
+                    <div class="swiper-slide box">
+                        <img src="image/🥑✨ Avocado Toast vibes only!__Simple_ Fresh….jpeg" alt="Avocado Toast">
+                        <div class="content">
+                            <h3>Avocado Toast</h3>
+                            <p>Smashed avocado on toated sourdough with chilli flakes and lemon.</p>
+                            <span>$7.50</span>
+                        </div>
+                    </div>
+                    <div class="swiper-slide box">
+                        <img src="image/mufff.jpeg" alt="Blueberry Muffin">
+                        <div class="content">
+                            <h3>Blueberry Muffin</h3>
+                            <p>Soft vanilla sponge loaded with juicy blueberries and crumble top.</p>
+                            <span>$3.50</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+
+            <!-- COFFEE CATALOGUE GRID -->
+            <div class="box-container product-grid">
+                <div class="box product-card" data-name="classic espresso coffee">
+                    <img src="image/classicexp.jpeg" alt="Classic Espresso">
+                    <div class="content">
+                        <h3>classic espresso</h3>
+                        <p>Rich, bold double shot with dark cocoa notes.</p>
+                        <span>$4.50</span>
+                        <button type="button" class="btn add-to-cart" data-id="sel-1" data-name="Classic Espresso" data-price="4.50">add to basket</button>
+                    </div>
+                </div>
+
+                <div class="box product-card" data-name="flat white coffee">
+                    <img src="image/flatwhte.jpeg" alt="Flat White">
+                    <div class="content">
+                        <h3>flat white</h3>
+                        <p>Velvety microfoam over double ristretto.</p>
+                        <span>$5.25</span>
+                        <button type="button" class="btn add-to-cart" data-id="sel-2" data-name="Flat White" data-price="5.25">add to basket</button>
+                    </div>
+                </div>
+
+                <div class="box product-card" data-name="cold brew iced coffee">
+                    <img src="image/Iced Vanilla Bean Cold Brew Coffee Swirl.jpeg" alt="Cold Brew">
+                    <div class="content">
+                        <h3>cold brew</h3>
+                        <p>18-hour slow-steeped chilled single-origin coffee.</p>
+                        <span>$5.50</span>
+                        <button type="button" class="btn add-to-cart" data-id="sel-3" data-name="Cold Brew" data-price="5.50">add to basket</button>
+                    </div>
+                </div>
+
+                <div class="box product-card" data-name="vanilla oat latte coffee">
+                    <img src="image/vanoat.jpeg" alt="Vanilla Oat Latte">
+                    <div class="content">
+                        <h3>vanilla oat latte</h3>
+                        <p>Creamy steamed oat milk with house vanilla syrup.</p>
+                        <span>$6.00</span>
+                        <button type="button" class="btn add-to-cart" data-id="sel-4" data-name="Vanilla Oat Latte" data-price="6.00">add to basket</button>
+                    </div>
+                </div>
+
+                <div class="box product-card" data-name="mocha delight coffee">
+                    <img src="image/mochdel.jpeg" alt="Mocha Delight">
+                    <div class="content">
+                        <h3>mocha delight</h3>
+                        <p>Single-origin espresso blended with Belgian chocolate.</p>
+                        <span>$6.25</span>
+                        <button type="button" class="btn add-to-cart" data-id="sel-5" data-name="Mocha Delight" data-price="6.25">add to basket</button>
+                    </div>
+                </div>
+
+                <div class="box product-card" data-name="caramel macchiato coffee">
+                    <img src="image/Caramel Macchiato Recipe - A Creamy, Caramel Goodness for Your Cozy Coffee Moment!.jpeg" alt="Caramel Macchiato">
+                    <div class="content">
+                        <h3>caramel macchiato</h3>
+                        <p>Layered espresso, steamed milk, and salted caramel.</p>
+                        <span>$6.50</span>
+                        <button type="button" class="btn add-to-cart" data-id="sel-6" data-name="Caramel Macchiato" data-price="6.50">add to basket</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOD SELECTION -->
+        <section class="menu" id="food-selection">
+            <h2 class="heading">food selection <span>freshly baked &amp; bites</span></h2>
+
+            <!-- FOOD CATALOGUE GRID -->
+            <div class="box-container product-grid">
+                <div class="box product-card" data-name="butter croissant pastry food">
+                    <img src="image/crosss.jpeg" alt="Butter Croissant">
+                    <div class="content">
+                        <h3>butter croissant</h3>
+                        <p>Flaky, golden French-style pastry baked fresh every morning.</p>
+                        <span>$3.75</span>
+                        <button type="button" class="btn add-to-cart" data-id="food-1" data-name="Butter Croissant" data-price="3.75">add to basket</button>
+                    </div>
+                </div>
+
+                <div class="box product-card" data-name="avocado toast sourdough food">
+                    <img src="image/🥑✨ Avocado Toast vibes only!__Simple_ Fresh….jpeg" alt="Avocado Toast">
+                    <div class="content">
+                        <h3>avocado toast</h3>
+                        <p>Smashed avocado on toasted sourdough with chilli flakes and lemon.</p>
+                        <span>$7.50</span>
+                        <button type="button" class="btn add-to-cart" data-id="food-2" data-name="Avocado Toast" data-price="7.50">add to basket</button>
+                    </div>
+                </div>
+
+                <div class="box product-card" data-name="blueberry muffin bakery food">
+                    <img src="image/mufff.jpeg" alt="Blueberry Muffin">
+                    <div class="content">
+                        <h3>blueberry muffin</h3>
+                        <p>Soft vanilla sponge loaded with juicy blueberries and crumble top.</p>
+                        <span>$3.50</span>
+                        <button type="button" class="btn add-to-cart" data-id="food-3" data-name="Blueberry Muffin" data-price="3.50">add to basket</button>
+                    </div>
+                </div>
+
+                <div class="box product-card" data-name="chicken pesto panini sandwich food">
+                    <img src="image/Grilled Chicken Panini Sandwich.jpeg" alt="Chicken Pesto Panini">
+                    <div class="content">
+                        <h3>chicken pesto panini</h3>
+                        <p>Grilled herb chicken, basil pesto, and melted mozzarella.</p>
+                        <span>$8.99</span>
+                        <button type="button" class="btn add-to-cart" data-id="food-4" data-name="Chicken Pesto Panini" data-price="8.99">add to basket</button>
+                    </div>
+                </div>
+
+                <div class="box product-card" data-name="cinnamon roll pastry food">
+                    <img src="image/cinrolss.jpeg" alt="Cinnamon Roll">
+                    <div class="content">
+                        <h3>cinnamon roll</h3>
+                        <p>Warm spiced brioche swirl finished with cream cheese glaze.</p>
+                        <span>$4.25</span>
+                        <button type="button" class="btn add-to-cart" data-id="food-5" data-name="Cinnamon Roll" data-price="4.25">add to basket</button>
+                    </div>
+                </div>
+
+                <div class="box product-card" data-name="espresso cheesecake dessert food">
+                    <img src="image/expresse cake.jpeg" alt="Espresso Cheesecake">
+                    <div class="content">
+                        <h3>espresso cheesecake</h3>
+                        <p>Creamy baked cheesecake infused with our house espresso roast.</p>
+                        <span>$5.99</span>
+                        <button type="button" class="btn add-to-cart" data-id="food-6" data-name="Espresso Cheesecake" data-price="5.99">add to basket</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="credit">created by <span>bean boutique web team</span> | all rights reserved</div>
+    </footer>
+
+    <script src="https://unpkg.com/swiper@7/swiper-bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Basket | Bean Boutique</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div id="menu-btn" class="fas fa-bars" aria-label="Toggle menu"></div>
+        <a href="index.html" class="logo">SunnySide Reload Barista <i class="fas fa-mug-hot"></i></a>
+        <nav class="navbar" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">home</a></li>
+                <li><a href="selection.html">coffee &amp; food</a></li>
+                <li><a href="blends.html">unique blends</a></li>
+                <li><a href="equipment.html">equipment</a></li>
+                <li><a href="reviews.html">reviews &amp; contact</a></li>
+            </ul>
+        </nav>
+        <a href="basket.html" class="btn cart-link active">
+            <i class="fas fa-shopping-basket"></i> basket (<span id="cart-count">0</span>)
+        </a>
+    </header>
+
+    <main class="page-top">
+        <section class="basket-section">
+            <h1 class="heading">your basket <span>checkout summary</span></h1>
+
+            <div class="basket-wrapper">
+                <div id="basket-items"></div>
+                <div class="basket-summary">
+                    <h3>total: <span id="basket-total">$0.00</span></h3>
+                    <button type="button" id="clear-basket" class="btn">clear basket</button>
+                    <button type="button" id="checkout-btn" class="btn">checkout</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="credit">created by <span>bean boutique web team</span> | all rights reserved</div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
